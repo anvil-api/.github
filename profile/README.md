@@ -17,7 +17,7 @@
 **Modular building blocks for production-grade APIs in Rust.**<br>
 Typed. Observable. Predictable. Composable from day one.
 
-[Repositories](#-repositories) · [Architecture](#-architecture) · [Principles](#-principles) · [Roadmap](#-roadmap) · [Contribute](#-contributing) · [RU](#-по-русски)
+[Repositories](#repositories) · [Architecture](#architecture) · [Principles](#principles) · [Roadmap](#roadmap) · [Contribute](#contributing) · [RU](#по-русски)
 
 </div>
 
@@ -83,7 +83,7 @@ read the [Code of Conduct](https://github.com/anvil-api/.github/blob/main/CODE_O
 and report vulnerabilities privately via the
 [Security Policy](https://github.com/anvil-api/.github/blob/main/SECURITY.md).
 
-## 🇷🇺 По-русски
+## По-русски
 
 <details>
 <summary>Кратко о проекте</summary>

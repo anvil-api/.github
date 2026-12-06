@@ -14,6 +14,6 @@ discussions and any public space where someone represents the project.
 
 ## Reporting
 
-Report violations privately to **<CONTACT_EMAIL>**. Reports are handled
+Report violations privately to **NO_EMAIL**. Reports are handled
 confidentially and in good faith. Maintainers may remove content, lock threads,
 or restrict participation to keep spaces safe.

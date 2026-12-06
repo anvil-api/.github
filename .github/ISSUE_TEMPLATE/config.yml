@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 💬 Question or idea
+  - name: Question or idea
     url: https://github.com/orgs/anvil-api/discussions
     about: Ask questions and discuss ideas in Discussions.
-  - name: 🔒 Report a vulnerability
+  - name: Report a vulnerability
     url: https://github.com/anvil-api/.github/blob/main/SECURITY.md
     about: Please report security issues privately, never as a public issue.

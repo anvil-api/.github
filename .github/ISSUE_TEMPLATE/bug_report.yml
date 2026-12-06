@@ -1,4 +1,4 @@
-name: 🐞 Bug report
+name: Bug report
 description: Something does not work as documented
 title: "bug: "
 labels: ["bug", "needs-triage"]

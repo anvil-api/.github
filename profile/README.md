@@ -23,7 +23,7 @@ Typed. Observable. Predictable. Composable from day one.
 
 ---
 
-## ⚒️ What is Anvil
+## What is Anvil
 
 Anvil is a set of small, focused crates that together form a solid base for
 building HTTP/API services: a core of shared types and errors, a routing layer,
@@ -35,7 +35,7 @@ batteries-included foundation.
 > Anvil is in **pre-alpha**. APIs are unstable until `0.1`. Follow the repositories
 > below for progress.
 
-## 📦 Repositories
+## Repositories
 
 | Repository | Purpose | Status |
 |---|---|---|
@@ -46,7 +46,7 @@ batteries-included foundation.
 | [`anvil-workflows`](https://github.com/anvil-api/anvil-workflows) | Reusable CI/CD workflows and composite actions | 🚧 in progress |
 | [`anvil-template`](https://github.com/anvil-api/anvil-template) | Opinionated template for a new Anvil service | 🧪 planned |
 
-## 🧭 Architecture
+## Architecture
 
 ```mermaid
 flowchart TB
@@ -75,7 +75,7 @@ flowchart TB
 - [ ] `0.3` — service template, examples, benchmarks
 - [ ] `1.0` — stable API and MSRV policy
 
-## 🤝 Contributing
+## Contributing
 
 Issues and pull requests are welcome. Start with
 [CONTRIBUTING](https://github.com/anvil-api/.github/blob/main/CONTRIBUTING.md),

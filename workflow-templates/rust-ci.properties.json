@@ -1,0 +1,7 @@
+{
+  "name": "Anvil · Rust CI",
+  "description": "fmt, clippy, tests, docs and cargo-deny for an Anvil Rust crate or workspace.",
+  "iconName": "octicon package",
+  "categories": ["Rust"],
+  "filePatterns": ["Cargo.toml$"]
+}

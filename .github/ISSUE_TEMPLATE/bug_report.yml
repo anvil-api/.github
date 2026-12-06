@@ -1,0 +1,61 @@
+name: 🐞 Bug report
+description: Something does not work as documented
+title: "bug: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time! Please search existing issues first.
+  - type: dropdown
+    id: crate
+    attributes:
+      label: Crate
+      options: [anvil-core, anvil-routing, anvil-runtime, anvil-process, anvil-template, other]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      placeholder: "0.1.0 / a1b2c3d"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: A small snippet or repository link that reproduces the problem.
+      render: rust
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: Output of `rustc -Vv` and your OS.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / backtrace
+      description: Run with `RUST_BACKTRACE=1` if relevant.
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and discussions
+          required: true
+        - label: This is not a security vulnerability
+          required: true

@@ -1,0 +1,9 @@
+# Repositories in the org may not exist yet; do not fail on them.
+exclude = [
+  '^https://github\.com/anvil-api/',
+  '^https://github\.com/orgs/anvil-api/',
+  'CONTACT_EMAIL',
+]
+max_retries = 2
+timeout = 20
+accept = [200, 206, 429]

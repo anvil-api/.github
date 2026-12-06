@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Anvil API — a Rust foundation for building APIs">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1F3F8"/></linearGradient>
+    <linearGradient id="fire" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7A1A"/><stop offset="1" stop-color="#FFB347"/></linearGradient>
+    <radialGradient id="glow" cx="0.18" cy="0.5" r="0.55"><stop offset="0" stop-color="#FF7A1A" stop-opacity="0.18"/><stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#0B0D12" stroke-opacity="0.06" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1280" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#grid)"/>
+  <rect width="1280" height="320" rx="20" fill="url(#glow)"/>
+  <g transform="translate(110 84) scale(1.9)" fill="url(#fire)"><path d="M8 22 L40 22 L40 12 L112 12 L112 30 L96 30 Q88 44 88 52 L88 60 L104 60 L104 72 L24 72 L24 60 L40 60 L40 52 Q40 40 32 30 L26 30 Q14 28 8 22 Z"/></g>
+  <g fill="url(#fire)"><circle cx="205" cy="62" r="3"/><circle cx="232" cy="48" r="2"/><circle cx="178" cy="44" r="2"/><circle cx="255" cy="70" r="1.6"/></g>
+  <text x="380" y="158" font-family="'SF Pro Display','Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="-2" fill="#12151C">ANVIL <tspan fill="url(#fire)">API</tspan></text>
+  <text x="384" y="206" font-family="'SF Pro Text','Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="27" fill="#4A5367">A Rust foundation for building fast, reliable APIs.</text>
+  <rect x="384" y="236" width="150" height="4" rx="2" fill="url(#fire)"/>
+</svg>

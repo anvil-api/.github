@@ -39,12 +39,12 @@ batteries-included foundation.
 
 | Repository | Purpose | Status |
 |---|---|---|
-| [`anvil-core`](https://github.com/anvil-api/anvil-core) | Shared types, error model, configuration primitives | 🚧 in progress |
-| [`anvil-routing`](https://github.com/anvil-api/anvil-routing) | Typed routing, extractors, middleware chain | 🚧 in progress |
-| [`anvil-runtime`](https://github.com/anvil-api/anvil-runtime) | Service lifecycle, graceful shutdown, telemetry wiring | 🚧 in progress |
-| [`anvil-process`](https://github.com/anvil-api/anvil-process) | Process supervision and background workers | 🧪 planned |
-| [`anvil-workflows`](https://github.com/anvil-api/anvil-workflows) | Reusable CI/CD workflows and composite actions | 🚧 in progress |
-| [`anvil-template`](https://github.com/anvil-api/anvil-template) | Opinionated template for a new Anvil service | 🧪 planned |
+| [`contracts`](https://github.com/anvil-api/contracts) | Shared types, error model, configuration primitives | 🚧 in progress |
+| [`routing`](https://github.com/anvil-api/routing) | Typed routing, extractors, middleware chain | 🚧 in progress |
+| [`runtime`](https://github.com/anvil-api/runtime) | Service lifecycle, graceful shutdown, telemetry wiring | 🚧 in progress |
+| [`process`](https://github.com/anvil-api/process) | Process supervision and background workers | 🧪 planned |
+| [`workflows`](https://github.com/anvil-api/workflows) | Reusable CI/CD workflows and composite actions | 🚧 in progress |
+| [`template`](https://github.com/anvil-api/template) | Opinionated template for a new Anvil service | 🧪 planned |
 
 ## Architecture
 

@@ -59,7 +59,7 @@ flowchart TB
     class app,runtime,routing,process,core c;
 ```
 
-## 🧱 Principles
+## Principles
 
 - **Safe by default** — `#![forbid(unsafe_code)]` across the workspace.
 - **Typed end to end** — errors, config and routes are types, not strings.
@@ -67,7 +67,7 @@ flowchart TB
 - **Small crates, sharp edges removed** — minimal dependency trees, audited with `cargo-deny`.
 - **Boring releases** — SemVer, conventional commits, reproducible CI, signed tags.
 
-## 🗺️ Roadmap
+## Roadmap
 
 - [x] Organization, standards and shared workflows
 - [ ] `0.1` — core + routing + runtime, documented public API

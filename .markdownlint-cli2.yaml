@@ -3,7 +3,7 @@ config:
   MD013: false   # line length
   MD033: false   # inline HTML (profile uses it)
   MD041: false   # first line heading
-  MD024: { siblings_only: true }
+  MD024: {siblings_only: true}
   MD060: false
 ignores:
   - node_modules

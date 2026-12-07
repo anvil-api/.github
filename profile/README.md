@@ -10,7 +10,6 @@
   <img alt="Language: Rust" src="https://img.shields.io/badge/language-Rust-FF7A1A?style=flat-square&logo=rust&logoColor=white&labelColor=151A24">
   <img alt="Edition 2024" src="https://img.shields.io/badge/edition-2024-FFB347?style=flat-square&labelColor=151A24">
   <img alt="Status: pre-alpha" src="https://img.shields.io/badge/status-pre--alpha-9AA3B5?style=flat-square&labelColor=151A24">
-  <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-E6E8EE?style=flat-square&labelColor=151A24">
   <img alt="unsafe forbidden" src="https://img.shields.io/badge/unsafe-forbidden-2EA043?style=flat-square&labelColor=151A24">
 </p>
 

@@ -34,30 +34,6 @@ batteries-included foundation.
 > Anvil is in **pre-alpha**. APIs are unstable until `0.1`. Follow the repositories
 > below for progress.
 
-## Repositories
-
-| Repository | Purpose | Status |
-|---|---|---|
-| [`contracts`](https://github.com/anvil-api/contracts) | Shared types, error model, configuration primitives | 🚧 in progress |
-| [`routing`](https://github.com/anvil-api/routing) | Typed routing, extractors, middleware chain | 🚧 in progress |
-| [`runtime`](https://github.com/anvil-api/runtime) | Service lifecycle, graceful shutdown, telemetry wiring | 🚧 in progress |
-| [`process`](https://github.com/anvil-api/process) | Process supervision and background workers | 🧪 planned |
-| [`workflows`](https://github.com/anvil-api/workflows) | Reusable CI/CD workflows and composite actions | 🚧 in progress |
-| [`template`](https://github.com/anvil-api/template) | Opinionated template for a new Anvil service | 🧪 planned |
-
-## Architecture
-
-```mermaid
-flowchart TB
-    app["Your service"] --> runtime["anvil-runtime<br/><sub>lifecycle · shutdown · telemetry</sub>"]
-    runtime --> routing["anvil-routing<br/><sub>routes · extractors · middleware</sub>"]
-    runtime --> process["anvil-process<br/><sub>supervision · workers</sub>"]
-    routing --> core["anvil-core<br/><sub>types · errors · config</sub>"]
-    process --> core
-    classDef c fill:#151A24,stroke:#FF7A1A,color:#F4F5F8;
-    class app,runtime,routing,process,core c;
-```
-
 ## Principles
 
 - **Safe by default** — `#![forbid(unsafe_code)]` across the workspace.
@@ -65,14 +41,6 @@ flowchart TB
 - **Observable** — structured logging, tracing and metrics are first-class.
 - **Small crates, sharp edges removed** — minimal dependency trees, audited with `cargo-deny`.
 - **Boring releases** — SemVer, conventional commits, reproducible CI, signed tags.
-
-## Roadmap
-
-- [x] Organization, standards and shared workflows
-- [ ] `0.1` — core + routing + runtime, documented public API
-- [ ] `0.2` — process supervision, OpenTelemetry integration
-- [ ] `0.3` — service template, examples, benchmarks
-- [ ] `1.0` — stable API and MSRV policy
 
 ## Contributing
 

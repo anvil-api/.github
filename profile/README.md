@@ -16,7 +16,7 @@
 **Modular building blocks for production-grade APIs in Rust.**<br>
 Typed. Observable. Predictable. Composable from day one.
 
-[Repositories](#repositories) · [Architecture](#architecture) · [Principles](#principles) · [Roadmap](#roadmap) · [Contribute](#contributing) · [RU](#по-русски)
+[Principles](#principles) · [Contribute](#contributing) · [RU](#по-русски)
 
 </div>
 
